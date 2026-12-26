@@ -1,0 +1,168 @@
+[
+  {
+    "id": "C01",
+    "claim": "Il lavoro a Tell Brak sostiene un modello di urbanizzazione non limitato alla sola Mesopotamia meridionale.",
+    "sites": [
+      "Tell Brak",
+      "Uruk"
+    ],
+    "sources": [
+      "S01"
+    ],
+    "confidence": "interpretazione supportata",
+    "review": "Verifica integrale e studi successivi"
+  },
+  {
+    "id": "C02",
+    "claim": "Le tavolette di Ur III documentano contabilità, lavoro agricolo e gestione istituzionale.",
+    "sites": [
+      "Ur",
+      "Mesopotamia meridionale"
+    ],
+    "sources": [
+      "S03",
+      "S04"
+    ],
+    "assets": [
+      "A01",
+      "A02",
+      "A03"
+    ],
+    "confidence": "documentato",
+    "review": "Controllare inventari e traduzioni specifiche"
+  },
+  {
+    "id": "C03",
+    "claim": "La ricerca digitale eBL permette di individuare frammenti pertinenti a una stessa composizione.",
+    "sources": [
+      "S06",
+      "S07"
+    ],
+    "confidence": "documentato",
+    "review": "Scegliere reperto e join verificati"
+  },
+  {
+    "id": "C04",
+    "claim": "I risultati del DNA antico del Neolitico settentrionale non costituiscono un campionamento rappresentativo dei Sumeri meridionali dell'età del Bronzo.",
+    "sites": [
+      "Bestansur",
+      "Alta Mesopotamia"
+    ],
+    "sources": [
+      "S09",
+      "S10",
+      "S11"
+    ],
+    "confidence": "documentato",
+    "review": "Leggere metodi e tabelle dei campioni"
+  },
+  {
+    "id": "C05",
+    "claim": "Lo studio del 2026 analizza dati genomici di 17 individui di Bakr Awa e isotopi di 12; mostra eterogeneità nell'età del Bronzo.",
+    "sites": [
+      "Bakr Awa"
+    ],
+    "sources": [
+      "S11"
+    ],
+    "assets": [
+      "A10"
+    ],
+    "confidence": "documentato",
+    "review": "Controllare figure 2 e 4 e sensibilità dei modelli"
+  },
+  {
+    "id": "C06",
+    "claim": "I tre individui dell'età del Ferro a Bakr Awa sono compatibili con integrazione delle ascendenze precedenti, non con sostituzione completa nel modello esaminato.",
+    "sites": [
+      "Bakr Awa"
+    ],
+    "sources": [
+      "S11"
+    ],
+    "confidence": "interpretazione supportata",
+    "review": "Limitare l'inferenza al campione e sito"
+  },
+  {
+    "id": "C07",
+    "claim": "La crisi accadica si colloca in un contesto di aridificazione; entità, tempi e causalità sono dibattuti e regionalmente differenti.",
+    "sources": [
+      "S12",
+      "S13",
+      "S14"
+    ],
+    "confidence": "controverso/non noto",
+    "review": "Confrontare simulazioni, indicatori isotopici, cronologie e continuità dei siti"
+  },
+  {
+    "id": "C08",
+    "claim": "La fine politica di Ur III è associata alla perdita di controllo delle province e alla conquista elamita, non alla scomparsa della cultura sumerica.",
+    "sites": [
+      "Ur",
+      "Isin",
+      "Elam"
+    ],
+    "sources": [
+      "S03",
+      "S15",
+      "S16"
+    ],
+    "confidence": "documentato",
+    "review": "Aggiungere lettere, edizioni e cronologia dichiarata"
+  },
+  {
+    "id": "C09",
+    "claim": "Il sedimento storico di Ur è stato nuovamente analizzato; il contesto Ubaid proposto precede di millenni la caduta di Ur III.",
+    "sites": [
+      "Ur"
+    ],
+    "sources": [
+      "S17",
+      "S18"
+    ],
+    "assets": [
+      "A11",
+      "A12"
+    ],
+    "confidence": "interpretazione supportata",
+    "review": "Estratti indicizzati S17 pp. 19–28; aprire il testo integrale, verificare datazione e ID reperto"
+  },
+  {
+    "id": "C10",
+    "claim": "Gli strati alluvionali di Ur, Kish e Shuruppak non costituiscono prova di un diluvio universale o di una simultanea distruzione della civiltà sumerica.",
+    "sites": [
+      "Ur",
+      "Kish",
+      "Shuruppak"
+    ],
+    "sources": [
+      "S17",
+      "S18",
+      "S20"
+    ],
+    "confidence": "documentato",
+    "review": "Aggiornare le cronologie sito per sito"
+  },
+  {
+    "id": "C11",
+    "claim": "La tradizione sumerica del diluvio contiene il re Ziusudra e la sopravvivenza di esseri umani e animali; il testimone è lacunoso.",
+    "sources": [
+      "S19",
+      "S20"
+    ],
+    "confidence": "documentato",
+    "review": "Verificare edizione moderna, inventario e data della copia"
+  },
+  {
+    "id": "C12",
+    "claim": "Le ripetute alluvioni possono aver alimentato la memoria letteraria; non è stabilito un singolo episodio originario.",
+    "sources": [
+      "S17",
+      "S18",
+      "S19",
+      "S20"
+    ],
+    "confidence": "controverso/non noto",
+    "review": "Confronto filologico con Atrahasis, Gilgamesh XI e Genesi; non supporre percorso diretto"
+  }
+]

@@ -1,0 +1,14 @@
+# Ricerca privata o materiali non autorizzati alla redistribuzione
+/private/
+/downloads/
+/reference-pdfs/
+/media-raw/
+/renders/
+/.env
+.env.*
+*.pdf
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
